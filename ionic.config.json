@@ -1,0 +1,7 @@
+{
+  "name": "semaforo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

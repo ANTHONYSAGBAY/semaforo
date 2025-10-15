@@ -1,0 +1,28 @@
+:host {
+  ion-content {
+    --background: green; /* color de fondo */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centra verticalmente */
+    align-items: center;     /* centra horizontalmente */
+  }
+
+  h1 {
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+
+  ion-button {
+    width: 150px;
+  
+  
+}
+.imagen-verde {
+  width: 200px;  /* ancho */
+  height: auto;  /* mantiene proporción */
+}
+
+}
